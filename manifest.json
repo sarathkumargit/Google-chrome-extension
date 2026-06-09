@@ -1,0 +1,9 @@
+{
+  "manifest_version": 3,
+  "name": "Cloudinary Video Uploader",
+  "version": "1.0.0",
+  "permissions": ["storage","clipboardWrite"],
+  "host_permissions": ["https://api.cloudinary.com/*"],
+  "action": {"default_popup":"popup.html"},
+  "background": {"service_worker":"background.js"}
+}

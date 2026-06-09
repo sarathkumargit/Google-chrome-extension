@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KD Video Uploader</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div class="popup-container">
+    <h2>KD Video Uploader</h2>
+    <input type="file" id="fileInput" accept="video/*" />
+    <button id="uploadBtn">Upload Video</button>
+    <button id="copyBtn" disabled>Copy Link</button>
+    <p id="status"></p>
+    <input id="linkInput" readonly />
+    <div id="loadingOverlay" class="loading-overlay hidden">
+      <div class="spinner"></div>
+      <span>Uploading...</span>
+    </div>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>
